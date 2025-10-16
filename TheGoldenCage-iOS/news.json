@@ -1,0 +1,156 @@
+[
+  {
+    "id": "NEWS_EMP_001",
+    "category": "company",
+    "sector": "tech",
+    "sentiment": "positive",
+    "magnitudePct": 0.12,
+    "durationTicks": 4,
+    "volMod": 0.08,
+    "tags": ["earnings"],
+    "contentVersion": 1
+  },
+  {
+    "id": "NEWS_EMP_002",
+    "category": "company",
+    "sector": "tech",
+    "sentiment": "negative",
+    "magnitudePct": -0.15,
+    "durationTicks": 3,
+    "volMod": -0.05,
+    "tags": ["product", "regulation"],
+    "contentVersion": 1
+  },
+  {
+    "id": "NEWS_EMP_003",
+    "category": "company",
+    "sector": "finance",
+    "sentiment": "positive",
+    "magnitudePct": 0.18,
+    "durationTicks": 5,
+    "volMod": 0.12,
+    "tags": ["merger"],
+    "contentVersion": 1
+  },
+  {
+    "id": "NEWS_EMP_004",
+    "category": "company",
+    "sector": "health",
+    "sentiment": "negative",
+    "magnitudePct": -0.10,
+    "durationTicks": 6,
+    "volMod": -0.08,
+    "tags": ["regulation", "rumor"],
+    "contentVersion": 1
+  },
+  {
+    "id": "NEWS_EMP_005",
+    "category": "company",
+    "sector": "energy",
+    "sentiment": "neutral",
+    "magnitudePct": 0.02,
+    "durationTicks": 2,
+    "volMod": 0.03,
+    "tags": ["product"],
+    "contentVersion": 1
+  },
+  {
+    "id": "NEWS_EMP_006",
+    "category": "company",
+    "sector": "tech",
+    "sentiment": "positive",
+    "magnitudePct": 0.20,
+    "durationTicks": 4,
+    "volMod": 0.15,
+    "tags": ["earnings", "product"],
+    "contentVersion": 1
+  },
+  {
+    "id": "NEWS_SECT_001",
+    "category": "sector",
+    "sector": "tech",
+    "sentiment": "positive",
+    "magnitudePct": 0.08,
+    "durationTicks": 5,
+    "volMod": 0.20,
+    "tags": ["rally"],
+    "contentVersion": 1
+  },
+  {
+    "id": "NEWS_SECT_002",
+    "category": "sector",
+    "sector": "energy",
+    "sentiment": "negative",
+    "magnitudePct": -0.12,
+    "durationTicks": 6,
+    "volMod": -0.18,
+    "tags": ["regulation"],
+    "contentVersion": 1
+  },
+  {
+    "id": "NEWS_SECT_003",
+    "category": "sector",
+    "sector": "finance",
+    "sentiment": "positive",
+    "magnitudePct": 0.10,
+    "durationTicks": 4,
+    "volMod": 0.25,
+    "tags": ["merger", "rally"],
+    "contentVersion": 1
+  },
+  {
+    "id": "NEWS_SECT_004",
+    "category": "sector",
+    "sector": "health",
+    "sentiment": "negative",
+    "magnitudePct": -0.14,
+    "durationTicks": 7,
+    "volMod": -0.22,
+    "tags": ["regulation", "crash"],
+    "contentVersion": 1
+  },
+  {
+    "id": "NEWS_MACRO_001",
+    "category": "macro",
+    "sector": null,
+    "sentiment": "positive",
+    "magnitudePct": 0.25,
+    "durationTicks": 8,
+    "volMod": 0.30,
+    "tags": ["rally"],
+    "contentVersion": 1
+  },
+  {
+    "id": "NEWS_MACRO_002",
+    "category": "macro",
+    "sector": null,
+    "sentiment": "negative",
+    "magnitudePct": -0.35,
+    "durationTicks": 3,
+    "volMod": -0.35,
+    "tags": ["blackSwan", "crash", "rumor"],
+    "contentVersion": 1
+  },
+  {
+    "id": "NEWS_BLACKSWAN_001",
+    "category": "macro",
+    "sector": null,
+    "sentiment": "negative",
+    "magnitudePct": -0.45,
+    "durationTicks": 2,
+    "volMod": -0.40,
+    "tags": ["blackSwan", "crash"],
+    "contentVersion": 1
+  },
+  {
+    "id": "NEWS_BLACKSWAN_002",
+    "category": "macro",
+    "sector": null,
+    "sentiment": "positive",
+    "magnitudePct": 0.60,
+    "durationTicks": 3,
+    "volMod": 0.45,
+    "tags": ["blackSwan", "rally"],
+    "contentVersion": 1
+  }
+]

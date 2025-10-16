@@ -1,0 +1,162 @@
+[
+  {
+    "id": "HACK_ACQ_001",
+    "tree": "acquisition",
+    "type": "passive",
+    "name": "Market Scanner",
+    "description": "Aumenta la volatilidad base del mercado para detectar más oportunidades.",
+    "effects": [
+      {
+        "id": "EFFECT_ACQ_001",
+        "kind": "ModifyVolatility",
+        "value": 0.15
+      }
+    ],
+    "cost": 80,
+    "contentVersion": 1
+  },
+  {
+    "id": "HACK_ACQ_002",
+    "tree": "acquisition",
+    "type": "exploit",
+    "name": "Short Position Amplifier",
+    "description": "Amplifica las ganancias de las posiciones en corto.",
+    "effects": [
+      {
+        "id": "EFFECT_ACQ_002",
+        "kind": "MultiplyPLOnShorts",
+        "value": 1.50
+      }
+    ],
+    "cost": 150,
+    "contentVersion": 1
+  },
+  {
+    "id": "HACK_ACQ_003",
+    "tree": "acquisition",
+    "type": "passive",
+    "name": "Enhanced Volatility",
+    "description": "Modera la volatilidad del mercado para operaciones más estables.",
+    "effects": [
+      {
+        "id": "EFFECT_ACQ_003",
+        "kind": "ModifyVolatility",
+        "value": -0.10
+      }
+    ],
+    "cost": 120,
+    "contentVersion": 1
+  },
+  {
+    "id": "HACK_FIL_001",
+    "tree": "filtering",
+    "type": "passive",
+    "name": "Volatility Booster",
+    "description": "Aumenta significativamente la volatilidad base del mercado.",
+    "effects": [
+      {
+        "id": "EFFECT_FIL_001",
+        "kind": "ModifyVolatility",
+        "value": 0.30
+      }
+    ],
+    "cost": 200,
+    "contentVersion": 1
+  },
+  {
+    "id": "HACK_FIL_002",
+    "tree": "filtering",
+    "type": "exploit",
+    "name": "Negative News Filter",
+    "description": "Filtra eventos de noticias negativas con probabilidad del 25%.",
+    "effects": [
+      {
+        "id": "EFFECT_FIL_002",
+        "kind": "IgnoreNegativeEvent",
+        "value": 0.25
+      }
+    ],
+    "cost": 180,
+    "contentVersion": 1
+  },
+  {
+    "id": "HACK_FIL_003",
+    "tree": "filtering",
+    "type": "passive",
+    "name": "Advanced News Filter",
+    "description": "Filtra eventos de noticias negativas con probabilidad del 40%.",
+    "effects": [
+      {
+        "id": "EFFECT_FIL_003",
+        "kind": "IgnoreNegativeEvent",
+        "value": 0.40
+      }
+    ],
+    "cost": 250,
+    "contentVersion": 1
+  },
+  {
+    "id": "HACK_MAN_001",
+    "tree": "manipulation",
+    "type": "exploit",
+    "name": "Short Fury",
+    "description": "Amplifica moderadamente las ganancias de posiciones en corto.",
+    "effects": [
+      {
+        "id": "EFFECT_MAN_001",
+        "kind": "MultiplyPLOnShorts",
+        "value": 1.25
+      }
+    ],
+    "cost": 220,
+    "contentVersion": 1
+  },
+  {
+    "id": "HACK_MAN_002",
+    "tree": "manipulation",
+    "type": "passive",
+    "name": "Market Stabilizer",
+    "description": "Reduce la volatilidad del mercado para operaciones más predecibles.",
+    "effects": [
+      {
+        "id": "EFFECT_MAN_002",
+        "kind": "ModifyVolatility",
+        "value": -0.20
+      }
+    ],
+    "cost": 160,
+    "contentVersion": 1
+  },
+  {
+    "id": "HACK_ACQ_004",
+    "tree": "acquisition",
+    "type": "exploit",
+    "name": "Extreme Short Amplifier",
+    "description": "Amplifica dramáticamente las ganancias de posiciones en corto.",
+    "effects": [
+      {
+        "id": "EFFECT_ACQ_004",
+        "kind": "MultiplyPLOnShorts",
+        "value": 2.00
+      }
+    ],
+    "cost": 300,
+    "contentVersion": 1
+  },
+  {
+    "id": "HACK_FIL_004",
+    "tree": "filtering",
+    "type": "passive",
+    "name": "Market Chaos",
+    "description": "Aumenta extremadamente la volatilidad del mercado.",
+    "effects": [
+      {
+        "id": "EFFECT_FIL_004",
+        "kind": "ModifyVolatility",
+        "value": 0.50
+      }
+    ],
+    "cost": 280,
+    "contentVersion": 1
+  }
+]
